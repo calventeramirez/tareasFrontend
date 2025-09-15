@@ -54,8 +54,8 @@ app/
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/tuusuario/tu-repo-front.git
-cd tu-repo-front
+git clone https://github.com/calventeramirez/tareasFrontend.git
+cd tareasFrontend
 ```
 
 2. Instala dependencias:
